@@ -1,5 +1,5 @@
-Source Code 
+[Source Code](http://github.com/halcwb/gensolver)
 
-Library docs 
+[Library Documentation](http://halcwb.github.io/gensolver) 
 
-API
+[API](http://halcwb.github.io/gensolver/reference/index.html)
